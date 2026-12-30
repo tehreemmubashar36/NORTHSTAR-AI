@@ -180,9 +180,9 @@ The core NORTHSTAR workflow has been implemented and tested, including:
 
 ## Author
 
-**Inshara Batool**
+**Tehreem Mubashar**
 
-GitHub: [Inshara-batool](https://github.com/Inshara-batool)
+GitHub: (https://github.com/tehreemmubashar36)
 
 ---
 
