@@ -1,0 +1,17 @@
+[project]
+name = "multi-agent-ai-system"
+version = "1.0.0"
+description = "Multi-agent AI travel planning system using LangGraph"
+requires-python = ">=3.12,<3.13"
+dependencies = [
+    "langgraph",
+    "langchain-google-genai",
+    "streamlit",
+    "python-dotenv",
+    "cryptography==45.0.7",
+    "mcp>=1.30.0",
+    "langchain-mcp-adapters>=0.3.2",
+]
+
+[tool.uv]
+package = false

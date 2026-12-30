@@ -1,0 +1,26 @@
+.venv/
+__pycache__/
+*.py[cod]
+.env
+.DS_Store
+.pytest_cache/
+
+# Local backups and temporary scripts
+app_before_hitl_fix.py
+app_stage5_backup.py
+patch_voyager.py
+
+# Build and test artifacts
+.pytest_cache/
+.coverage
+htmlcov/
+dist/
+build/
+*.log
+
+# Secrets and local configuration
+.env.*
+!.env.example
+.streamlit/secrets.toml
+secrets.toml
+credentials.json
